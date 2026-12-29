@@ -1,0 +1,3 @@
+Data compression is the encoding of information with fewer bits than its original representation needs. It can be lossless or lossy. Lossless methods find statistical redundancy and eliminate it, so no information is lost. Lossy methods identify information that is unnecessary and remove it.
+
+It is useful because it reduces the use of resources such as storage space or transmission capacity. For example, I can keep more songs on my phone.

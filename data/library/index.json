@@ -1,0 +1,524 @@
+[
+ {
+  "id": "computer",
+  "title": "Computer",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Computer"
+ },
+ {
+  "id": "database",
+  "title": "Database",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Database"
+ },
+ {
+  "id": "unicode",
+  "title": "Unicode",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Unicode"
+ },
+ {
+  "id": "ascii",
+  "title": "ASCII",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/ASCII"
+ },
+ {
+  "id": "usb",
+  "title": "USB",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/USB"
+ },
+ {
+  "id": "software-testing",
+  "title": "Software testing",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Software_testing"
+ },
+ {
+  "id": "data-compression",
+  "title": "Data compression",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Data_compression"
+ },
+ {
+  "id": "computer-security",
+  "title": "Computer security",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Computer_security"
+ },
+ {
+  "id": "web-browser",
+  "title": "Web browser",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Web_browser"
+ },
+ {
+  "id": "transistor",
+  "title": "Transistor",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Transistor"
+ },
+ {
+  "id": "packet-switching",
+  "title": "Packet switching",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Packet_switching"
+ },
+ {
+  "id": "computational-complexity-theory",
+  "title": "Computational complexity theory",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Computational_complexity_theory"
+ },
+ {
+  "id": "prime-number",
+  "title": "Prime number",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Prime_number"
+ },
+ {
+  "id": "group-mathematics",
+  "title": "Group (mathematics)",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Group_(mathematics)"
+ },
+ {
+  "id": "john-von-neumann",
+  "title": "John von Neumann",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/John_von_Neumann"
+ },
+ {
+  "id": "alexander-graham-bell",
+  "title": "Alexander Graham Bell",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Alexander_Graham_Bell"
+ },
+ {
+  "id": "nikola-tesla",
+  "title": "Nikola Tesla",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Nikola_Tesla"
+ },
+ {
+  "id": "richard-feynman",
+  "title": "Richard Feynman",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Richard_Feynman"
+ },
+ {
+  "id": "internet-service-provider",
+  "title": "Internet service provider",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Internet_service_provider"
+ },
+ {
+  "id": "intellectual-property",
+  "title": "Intellectual property",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Intellectual_property"
+ },
+ {
+  "id": "copyright-infringement",
+  "title": "Copyright infringement",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Copyright_infringement"
+ },
+ {
+  "id": "solar-energy",
+  "title": "Solar energy",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Solar_energy"
+ },
+ {
+  "id": "renewable-energy-commercialization",
+  "title": "Renewable energy commercialization",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Renewable_energy_commercialization"
+ },
+ {
+  "id": "energy",
+  "title": "Energy",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Energy"
+ },
+ {
+  "id": "force",
+  "title": "Force",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Force"
+ },
+ {
+  "id": "electric-motor",
+  "title": "Electric motor",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Electric_motor"
+ },
+ {
+  "id": "capacitor",
+  "title": "Capacitor",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Capacitor"
+ },
+ {
+  "id": "light-emitting-diode",
+  "title": "Light-emitting diode",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Light-emitting_diode"
+ },
+ {
+  "id": "steam-engine",
+  "title": "Steam engine",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Steam_engine"
+ },
+ {
+  "id": "oxygen",
+  "title": "Oxygen",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Oxygen"
+ },
+ {
+  "id": "hydrogen",
+  "title": "Hydrogen",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Hydrogen"
+ },
+ {
+  "id": "uranium",
+  "title": "Uranium",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Uranium"
+ },
+ {
+  "id": "copper",
+  "title": "Copper",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Copper"
+ },
+ {
+  "id": "glass",
+  "title": "Glass",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Glass"
+ },
+ {
+  "id": "biodiversity",
+  "title": "Biodiversity",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Biodiversity"
+ },
+ {
+  "id": "amazon-rainforest",
+  "title": "Amazon rainforest",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Amazon_rainforest"
+ },
+ {
+  "id": "chloroplast",
+  "title": "Chloroplast",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Chloroplast"
+ },
+ {
+  "id": "genome",
+  "title": "Genome",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Genome"
+ },
+ {
+  "id": "gene",
+  "title": "Gene",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Gene"
+ },
+ {
+  "id": "brain",
+  "title": "Brain",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Brain"
+ },
+ {
+  "id": "bacteria",
+  "title": "Bacteria",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Bacteria"
+ },
+ {
+  "id": "immune-system",
+  "title": "Immune system",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Immune_system"
+ },
+ {
+  "id": "antibiotics",
+  "title": "Antibiotics",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Antibiotics"
+ },
+ {
+  "id": "tuberculosis",
+  "title": "Tuberculosis",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Tuberculosis"
+ },
+ {
+  "id": "asthma",
+  "title": "Asthma",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Asthma"
+ },
+ {
+  "id": "memory",
+  "title": "Memory",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Memory"
+ },
+ {
+  "id": "bird-migration",
+  "title": "Bird migration",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Bird_migration"
+ },
+ {
+  "id": "digestion",
+  "title": "Digestion",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Digestion"
+ },
+ {
+  "id": "nutrition",
+  "title": "Nutrition",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Nutrition"
+ },
+ {
+  "id": "education",
+  "title": "Education",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Education"
+ },
+ {
+  "id": "university",
+  "title": "University",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/University"
+ },
+ {
+  "id": "teacher",
+  "title": "Teacher",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Teacher"
+ },
+ {
+  "id": "economic-inequality",
+  "title": "Economic inequality",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Economic_inequality"
+ },
+ {
+  "id": "child-labour",
+  "title": "Child labour",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Child_labour"
+ },
+ {
+  "id": "rule-of-law",
+  "title": "Rule of law",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Rule_of_law"
+ },
+ {
+  "id": "civil-disobedience",
+  "title": "Civil disobedience",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Civil_disobedience"
+ },
+ {
+  "id": "federalism",
+  "title": "Federalism",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Federalism"
+ },
+ {
+  "id": "imperialism",
+  "title": "Imperialism",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Imperialism"
+ },
+ {
+  "id": "british-empire",
+  "title": "British Empire",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/British_Empire"
+ },
+ {
+  "id": "east-india-company",
+  "title": "East India Company",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/East_India_Company"
+ },
+ {
+  "id": "age-of-enlightenment",
+  "title": "Age of Enlightenment",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Age_of_Enlightenment"
+ },
+ {
+  "id": "on-the-origin-of-species",
+  "title": "On the Origin of Species",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/On_the_Origin_of_Species"
+ },
+ {
+  "id": "history-of-india",
+  "title": "History of India",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/History_of_India"
+ },
+ {
+  "id": "new-delhi",
+  "title": "New Delhi",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/New_Delhi"
+ },
+ {
+  "id": "rajasthan",
+  "title": "Rajasthan",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Rajasthan"
+ },
+ {
+  "id": "himachal-pradesh",
+  "title": "Himachal Pradesh",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Himachal_Pradesh"
+ },
+ {
+  "id": "hyderabad",
+  "title": "Hyderabad",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Hyderabad"
+ },
+ {
+  "id": "sanskrit",
+  "title": "Sanskrit",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Sanskrit"
+ },
+ {
+  "id": "buddhism",
+  "title": "Buddhism",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Buddhism"
+ },
+ {
+  "id": "hindu-philosophy",
+  "title": "Hindu philosophy",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Hindu_philosophy"
+ },
+ {
+  "id": "time",
+  "title": "Time",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Time"
+ },
+ {
+  "id": "paper",
+  "title": "Paper",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Paper"
+ },
+ {
+  "id": "architecture",
+  "title": "Architecture",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Architecture"
+ },
+ {
+  "id": "communication",
+  "title": "Communication",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Communication"
+ },
+ {
+  "id": "railway-electrification-system",
+  "title": "Railway electrification system",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Railway_electrification_system"
+ },
+ {
+  "id": "space-race",
+  "title": "Space Race",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Space_Race"
+ },
+ {
+  "id": "apollo-program",
+  "title": "Apollo program",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Apollo_program"
+ },
+ {
+  "id": "intergovernmental-panel-on-climate-change",
+  "title": "Intergovernmental Panel on Climate Change",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Intergovernmental_Panel_on_Climate_Change"
+ },
+ {
+  "id": "geology",
+  "title": "Geology",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Geology"
+ },
+ {
+  "id": "kathmandu",
+  "title": "Kathmandu",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Kathmandu"
+ },
+ {
+  "id": "black-death",
+  "title": "Black Death",
+  "lang": "en",
+  "source": "https://en.wikipedia.org/wiki/Black_Death"
+ },
+ {
+  "id": "hi-nikola-tesla",
+  "title": "Nikola Tesla (Hindi)",
+  "lang": "hi",
+  "source": "https://github.com/google-deepmind/xquad"
+ },
+ {
+  "id": "hi-amazon-rainforest",
+  "title": "Amazon rainforest (Hindi)",
+  "lang": "hi",
+  "source": "https://github.com/google-deepmind/xquad"
+ },
+ {
+  "id": "hi-oxygen",
+  "title": "Oxygen (Hindi)",
+  "lang": "hi",
+  "source": "https://github.com/google-deepmind/xquad"
+ },
+ {
+  "id": "hi-steam-engine",
+  "title": "Steam engine (Hindi)",
+  "lang": "hi",
+  "source": "https://github.com/google-deepmind/xquad"
+ },
+ {
+  "id": "hi-immune-system",
+  "title": "Immune system (Hindi)",
+  "lang": "hi",
+  "source": "https://github.com/google-deepmind/xquad"
+ },
+ {
+  "id": "hi-prime-number",
+  "title": "Prime number (Hindi)",
+  "lang": "hi",
+  "source": "https://github.com/google-deepmind/xquad"
+ }
+]

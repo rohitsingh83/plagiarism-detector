@@ -1,0 +1,5 @@
+Think of a classroom register. Writing P for present and A for absent, instead of the whole word, saves ink on every line, and any teacher can still read it. That is how lossless compression works: frequent things get short names.
+
+Now think of a photocopy of a photocopy. Each copy is lighter and a little dirtier than the one before, and you cannot go back to the first page. Lossy compression has the same one-way nature, although a good program hides the damage well.
+
+At home we scanned my grandfather's letters. We kept one large file that loses nothing for the family record, and sent small lossy copies to our relatives.

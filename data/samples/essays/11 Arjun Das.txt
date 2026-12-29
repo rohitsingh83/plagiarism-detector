@@ -1,0 +1,3 @@
+My father prints photographs for weddings, so in our shop this question is about money. He shoots in RAW, which takes 30 MB for each picture, and a wedding fills four cards. The customer gets JPEG files of 4 MB. JPEG is lossy: once the shadows are gone, no editing can bring them back, and that is why he never deletes the RAW until the album is paid for.
+
+Lossless formats also exist for pictures. PNG is one. We use it for the shop logo because sharp edges and flat colours stay clean.

@@ -1,0 +1,3 @@
+Every file is only a long row of zeros and ones, and compression tries to make that row shorter. A zip file is the example everyone knows. When I unzip my assignment I get back exactly the same document, so zip must be lossless.
+
+The other type gives up some detail. Lossy compression is like telling a friend the story of a movie. You keep the plot and drop the scenes that do not matter, so the friend gets the idea but could never film it again. The very high sounds that most people miss are thrown away, and the file becomes about ten times smaller.

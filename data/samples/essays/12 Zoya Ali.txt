@@ -1,0 +1,5 @@
+One website says that "lossless compression reduces bits by identifying and eliminating statistical redundancy" (Wikipedia, Data compression, 2016). In simple words, it removes repetition, not meaning.
+
+I checked this with two files. The first had the word "hello" written ten thousand times, and its zip was tiny. The second was full of random letters, and its zip was almost as big as the file itself. If there is no repetition, there is nothing to remove.
+
+Lossy compression is different because it removes meaning too, but only the part we will not miss, like the faint sounds under a loud drum.

@@ -1,0 +1,5 @@
+Compression means writing the same information in less space. A good way to explain it is a shopping list. If my mother writes "milk milk milk milk", I can write "milk x 4" and nobody loses anything. That is lossless, because the long list can be rebuilt from the short one.
+
+Lossy compression is more like telling a friend the story of a movie. You keep the plot and drop the scenes that do not matter, so the friend gets the idea but could never film it again from your version. Songs on my laptop work like this. The very high sounds that most people miss are thrown away, and the file becomes about ten times smaller.
+
+I have seen this in WhatsApp, where pictures become blurry after many forwards.

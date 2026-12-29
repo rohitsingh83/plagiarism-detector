@@ -1,0 +1,1 @@
+What is data compression? Explain the difference between lossless and lossy compression, and give one example from your own life.

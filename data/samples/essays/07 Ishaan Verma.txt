@@ -1,0 +1,3 @@
+I first met compression while playing a cricket game that refused to install because my phone was full. The store said 400 MB, yet the installed game took 1.1 GB. The download had been squeezed, and my phone had to unsqueeze it before playing. Since a game with missing pieces would crash, this squeezing had to be lossless.
+
+Video calls are the opposite. On slow internet my teacher's face turns into a painting, but I still understand her. The app chooses to lose the picture rather than the voice. So the choice depends on what you can live without.

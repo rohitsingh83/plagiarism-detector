@@ -1,0 +1,3 @@
+When I send a video to my aunt in Chennai, it leaves my phone at 90 MB and reaches her at 7 MB. Something has clearly been removed. What is removed is detail the eye does not check, such as tiny changes of colour in a wall behind the dancer. This is the lossy kind, and there is no way for my aunt to get those colours back.
+
+A bank could not work like that. If one digit of a balance went missing the whole thing would be useless, so tables and programs are packed with lossless methods. They look for patterns, give the common ones short codes, and keep a key so everything can be opened again perfectly.

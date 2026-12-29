@@ -1,0 +1,3 @@
+Morse code is the oldest example I could find. The letter E, which is used all the time, is one dot, and Q, which is rare, is four signals long. Nobody loses a letter, so Morse is a lossless idea from the days of the telegraph.
+
+For lossy I would choose the weather report. The office measures the temperature every minute, but the newspaper prints one number for the whole day. It is shorter and good enough for deciding about an umbrella, but you cannot work out the temperature at 3 pm from it.

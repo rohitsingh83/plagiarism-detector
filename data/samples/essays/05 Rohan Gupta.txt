@@ -1,0 +1,3 @@
+Data compression involves encoding information using fewer bits than the original representation. Compression can be either lossy or lossless. Lossless compression reduces bits by identifying and eliminating statistical redundancy. No information is lost in lossless compression. Lossy compression reduces bits by identifying unnecessary information and removing it.
+
+Compression is useful because it helps reduce resource usage, such as data storage space or transmission capacity. In my own life I use it when I make a zip of my project.
