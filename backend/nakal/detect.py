@@ -18,6 +18,7 @@ from .winnow import FingerprintIndex
 
 RUN = 7              # shortest identical run that counts as copied
 GAP = 3              # copied runs this close together are one passage
+EDGE = 3             # a run may end this far into the next sentence by chance
 SOURCES = 12         # sources read closely
 REWORDED = 0.54      # least likeness for a reworded sentence, see tools/evaluate.py
 EDITED = 0.62        # share of words kept in place that makes it "edited"
@@ -110,7 +111,7 @@ def _copied(q, corpus, only, skip) -> list[Match]:
         runs += [(*r, source) for r in maximal_runs(q.words, corpus.docs[source].words, RUN)]
     # Words the teacher chose to ignore are cut out of the runs before tiling.
     runs = [piece for r in runs for piece in _without(r, skip)]
-    tiles = cover(runs, len(q), RUN)
+    tiles = [_trim(q, *t) for t in cover(runs, len(q), RUN)]
 
     matches: list[Match] = []
     for i, j, n, source in tiles:
@@ -125,6 +126,18 @@ def _copied(q, corpus, only, skip) -> list[Match]:
         if m.likeness < 0.92:
             m.kind = "edited"
     return matches
+
+
+def _trim(q: Doc, i: int, j: int, n: int, source: str) -> tuple[int, int, int, str]:
+    """Drop up to EDGE words that spill into the next or previous sentence by chance."""
+    starts = [a for a, _ in q.sentences]
+    head = next((a - i for a in starts if 0 < a - i <= EDGE), 0)
+    if n - head >= RUN:
+        i, j, n = i + head, j + head, n - head
+    tail = next((i + n - a for a in starts if 0 < i + n - a <= EDGE), 0)
+    if n - tail >= RUN:
+        n -= tail
+    return i, j, n, source
 
 
 def _without(run, skip):

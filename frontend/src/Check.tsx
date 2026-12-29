@@ -203,7 +203,7 @@ function Summary({ result, notes }: { result: Result; notes: string[] }) {
       )}
       {!used && <p className="soft">This only means that the library has no source for it. Text copied from somewhere else will not show up.</p>}
       {swapped + hidden > 0 && (
-        <p className="warn"><b>Someone tried to hide a copy.</b> {swapped > 0 && `${count(swapped, "word")} with look-alike letters from another alphabet. `}
+        <p className="warn"><b>Some words were disguised.</b> {swapped > 0 && `${count(swapped, "word")} with look-alike letters from another alphabet. `}
           {hidden > 0 && `${count(hidden, "word")} with invisible characters. `}They are ringed on the sheet.</p>
       )}
       {notes.map((n) => <p className="warn" key={n}>{n}</p>)}

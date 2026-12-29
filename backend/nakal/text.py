@@ -58,9 +58,10 @@ def fold(word: str) -> tuple[str, str | None]:
         return word.lower(), None
     hindi = any("\u0900" <= c <= "\u097f" for c in word)
     if _INVISIBLE_RE.search(word):
-        word = _INVISIBLE_RE.sub("", word)
-        # Hindi spelling uses two of the invisible joiners, so only other scripts are suspicious.
-        if not hindi:
+        before, word = word, _INVISIBLE_RE.sub("", word)
+        # Hindi spelling uses two of the invisible joiners. Soft hyphens and byte order marks
+        # come from ordinary programs. Anything else has no reason to be inside a word.
+        if not hindi and not set(before) & set(INVISIBLE) <= set("\u00ad\ufeff"):
             trick = "invisible"
     word = unicodedata.normalize("NFKC", word).replace("\u2019", "'")
     # A word in real Russian or Greek has no Latin letters: only mixtures are lookalikes.

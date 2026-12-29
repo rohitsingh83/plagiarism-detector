@@ -47,6 +47,16 @@ def test_disguised_letters_are_folded_and_reported():
     assert set(d.tricks) == {"lookalike", "invisible"}
 
 
+def test_soft_hyphens_are_removed_but_not_suspicious():
+    d = read("\ufeffcom\u00adpression works")
+    assert d.words == ["compression", "works"] and not d.tricks
+
+
+def test_copied_run_does_not_spill_into_the_next_sentence(corpus):
+    r = check(read("The sowing of rice depends on wet fields. When the river is high we stay at home."), corpus)
+    assert [(m.a, m.b) for m in r.matches] == [(0, 8)]
+
+
 def test_real_scripts_are_not_reported_as_tricks():
     assert not read("Привет мир. Ελληνικά. क्\u200dष और र्\u200dय. Crème brûlée").tricks
     assert read("Привет").words == ["привет"]

@@ -12,7 +12,7 @@ const NAMES = {
   horspool: ["Horspool", "Starts from the right end of the pattern, so it can jump far."],
 } as const;
 const PRESETS = [
-  ["nakalchi ne nakal ki, nakal pakdi gayi", "nakal pakdi"], ["aaaaaaaaaaaaaaaaaaaaaaab", "aaaab"], ["ababcababdababcababcabab", "ababcabab"],
+  ["usne nakal ki, nakal nakal nakalchi pakda gaya", "nakal nakalchi"], ["aaaaaaaaaaaaaaaaaaaaaaab", "aaaab"], ["ababcababdababcababcabab", "ababcabab"],
 ];
 
 function SearchRace() {
@@ -166,7 +166,7 @@ function Buckets() {
           onPointerMove={(e) => { const r = e.currentTarget.getBoundingClientRect(); setHover(Math.max(0, Math.min(50, Math.round((((e.clientX - r.left) / r.width) * W - L) / (W - L - 12) * 50)))); }}
           onPointerLeave={() => setHover(undefined)}>
           {[0, 0.5, 1].map((v) => <g key={v}><line x1={L} x2={W - 12} y1={y(v)} y2={y(v)} className="grid" /><text x={L - 6} y={y(v) + 5} textAnchor="end">{v * 100}%</text></g>)}
-          {[0, 25, 50].map((v) => <text key={v} x={x(v)} y={H - B + 18} textAnchor="middle">{v * 2}%</text>)}
+          {[0, 25, 50].map((v) => <text key={v} x={x(v)} y={H - B + 18} textAnchor={v === 50 ? "end" : "middle"}>{v * 2}%</text>)}
           <text x={(L + W) / 2} y={H - 4} textAnchor="middle">Similarity of the two documents</text>
           <path d={"M" + curve.map((v, n) => `${x(n)} ${y(v)}`).join("L")} className="line" />
           <line x1={x(i)} x2={x(i)} y1={T} y2={H - B} className="cross" /><circle cx={x(i)} cy={y(curve[i])} r={5} className="dot" />

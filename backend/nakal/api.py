@@ -84,6 +84,10 @@ def _excerpt(match: dict, s: Doc) -> None:
     """Attach the source passage with a little text around it."""
     left = max(0, match["s_start"] - 160)
     right = min(len(s.raw), match["s_end"] + 160)
+    while 0 < left < match["s_start"] and not s.raw[left - 1].isspace():      # start and stop at whole words
+        left += 1
+    while match["s_end"] < right < len(s.raw) and not s.raw[right].isspace():
+        right -= 1
     match["passage"], match["passage_at"] = s.raw[left:right], left
 
 

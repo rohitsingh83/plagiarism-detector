@@ -31,15 +31,15 @@ export default function Accuracy() {
               <g key={r.key} transform={`translate(0 ${n * 84})`}>
                 <text x={8} y={16}>{r.name}</text>
                 <line x1={8} x2={592} y1={76} y2={76} className="grid" />
+                <line x1={x(cut) - 3} x2={x(cut) - 3} y1={24} y2={76} className="cut" />
                 {dots.map(([s, up], i) => <circle key={i} cx={x(s)} cy={69 - up * 9} r={4} className={(s >= cut) === (n > 0) ? "right" : "wrong"}><title>{s}%</title></circle>)}
                 {tall.map(([s, many]) => <text key={s} x={x(s) + (s > 50 ? -9 : 9)} y={37} textAnchor={s > 50 ? "end" : "start"}>{many} at {s}%</text>)}
               </g>
             );
           })}
-          <line x1={x(cut) - 3} x2={x(cut) - 3} y1={22} y2={330} className="cut" />
           {[0, 25, 50, 75, 100].map((v) => <text key={v} x={x(v)} y={360} textAnchor={v === 0 ? "start" : v === 100 ? "end" : "middle"}>{v}%</text>)}
         </svg>
-        <label className="slide"><span>Flag an essay at <b>{cut}%</b> or more</span><input type="range" min={1} max={99} value={cut} onChange={(e) => setCut(+e.target.value)} /></label>
+        <label className="slide"><span>Flag an essay from this score <b>{cut}%</b></span><input type="range" min={1} max={99} value={cut} onChange={(e) => setCut(+e.target.value)} /></label>
         <p className="outcome"><b>{caught} of {copies.length}</b> copied essays caught. <b>{wrong} of {honest.length}</b> honest essays wrongly flagged.</p>
         <p className="soft">Filled dots are judged correctly at this cut-off, and hollow dots are not.
           {version === "nakal" && cut >= 9 && cut <= 12 && " The two copied essays near zero took their text from pages that are not in the library."}</p>

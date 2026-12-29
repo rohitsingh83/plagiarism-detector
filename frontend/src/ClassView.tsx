@@ -88,12 +88,12 @@ export default function ClassView({ look }: { look: number }) {
   return (
     <div className="class">
       <section className="card ring-card">
-        <div className="row"><h2>{groups.length ? `${count(groups.length, "group")} share text` : "No shared text at this level"}</h2>
+        <div className="row"><h2>{groups.length ? `${count(groups.length, "group")} ${groups.length === 1 ? "shares" : "share"} text` : "No shared text at this level"}</h2>
           <button className="plain" onClick={clear}>Start again</button></div>
         <Ring names={files.map((f) => f.name)} groups={groups} pairs={shown} chosen={chosen} pick={pick} library={result.library} />
         <label className="slide"><span>Show pairs that share at least <b>{cut}%</b></span>
           <input type="range" min={look} max={100} value={cut} onChange={(e) => setCut(+e.target.value)} /></label>
-        <p className="soft">Read closely: {result.compared} of {count(result.possible, "possible pair")}, in {result.ms} ms. MinHash and fingerprints showed that the rest share nothing long enough.</p>
+        <p className="soft">Read closely: {result.compared} of {count(result.possible, "possible pair")}, in {result.ms} ms.{result.compared < result.possible && " MinHash and fingerprints ruled out the rest."}</p>
       </section>
       <section className="card">
         <h2>Pairs</h2>
