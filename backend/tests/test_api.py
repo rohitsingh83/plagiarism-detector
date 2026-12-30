@@ -91,3 +91,11 @@ def test_lab():
     curve = client.get("/api/lab/lsh").json()
     assert curve[0] == 0 and curve[-1] == 1 and curve == sorted(curve)
     assert client.get("/api/accuracy").json()["essays"]["answers"] == 95
+
+
+def test_public_library_is_read_only(monkeypatch):
+    monkeypatch.setattr("nakal.api.PUBLIC", True)
+    assert client.get("/api/info").json()["public"]
+    assert client.post("/api/index", json={"title": "Kites", "text": TEXT}).status_code == 403
+    assert client.delete("/api/library/solar-energy").status_code == 403
+    assert client.post("/api/analyze", json={"text": TEXT}).status_code == 200

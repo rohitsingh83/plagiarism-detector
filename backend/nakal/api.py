@@ -24,8 +24,12 @@ library = Library(ROOT / "data" / "library", Path(os.environ.get("NAKAL_DATA", R
 # Both cut-offs come from tools/evaluate.py: no honest essay there scored 10 or more.
 LOOK, SERIOUS = 10, 45
 MAX_CLASS = 60
+PUBLIC = os.environ.get("NAKAL_PUBLIC") == "1"   # on the open internet, visitors cannot change the shared library
 
 app = FastAPI(title="Nakal", description="Plagiarism detector built on string-matching algorithms written from scratch.")
+
+
+CLOSED = "The library of this public copy is read only. Run Nakal on your own computer to add documents."
 
 
 class NewDocument(BaseModel):
@@ -100,7 +104,7 @@ def info():
     docs = library.info.values()
     return {"documents": len(docs), "words": sum(d["words"] for d in docs),
             "fingerprints": sum(map(len, library.corpus.prints.of.values())),
-            "look": LOOK, "serious": SERIOUS, "run": RUN,
+            "public": PUBLIC, "look": LOOK, "serious": SERIOUS, "run": RUN,
             "samples": json.loads((SAMPLES / "check" / "index.json").read_text(encoding="utf-8"))}
 
 
@@ -155,6 +159,8 @@ def document(doc_id: str):
 @app.post("/api/index", status_code=201)
 def index(d: NewDocument):
     """Add a document to the library."""
+    if PUBLIC:
+        raise HTTPException(403, CLOSED)
     if not read(d.text).words:
         raise HTTPException(422, "The document has no words.")
     if twin := library.twin(d.text):
@@ -164,6 +170,8 @@ def index(d: NewDocument):
 
 @app.delete("/api/library/{doc_id}", status_code=204)
 def remove(doc_id: str):
+    if PUBLIC:
+        raise HTTPException(403, CLOSED)
     if not library.remove(doc_id):
         raise HTTPException(404, "Only documents you added can be removed.")
     return Response(status_code=204)

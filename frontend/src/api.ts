@@ -11,7 +11,7 @@ export type Result = {
   tricks: Partial<Record<"invisible" | "lookalike", [number, number][]>>;
 };
 export type Info = {
-  documents: number; words: number; fingerprints: number; look: number; serious: number; run: number;
+  documents: number; words: number; fingerprints: number; public: boolean; look: number; serious: number; run: number;
   samples: { id: string; title: string; about: string }[];
 };
 export type Doc = { id: string; title: string; lang: string; source: string; words: number; mine: boolean };
