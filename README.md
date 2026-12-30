@@ -1,5 +1,7 @@
 # Nakal नकल: a plagiarism detector that shows its working
 
+**[Try it live](https://nakal-plagiarism-detector.vercel.app)** (the first visit after a quiet spell takes a few seconds to start)
+
 Paste an essay and get it back marked in red pen: what was copied, what was edited, what was reworded, and where each part came from. Every string matching algorithm is written from scratch in Python. *Nakal* is Hindi for "copy", and for cheating in an exam.
 
 ![An essay marked like a teacher's answer sheet](docs/screenshots/check.jpg)
@@ -114,7 +116,7 @@ uvicorn nakal.api:app --app-dir backend --port 8000
 
 Then open http://localhost:8000. The API is documented at http://localhost:8000/docs. For frontend work, run `npm run dev` in `frontend` beside the server.
 
-Documents you add to the library are saved in `var/library`, or in the folder named by `NAKAL_DATA`. There are no accounts, so do not put a copy with private essays on the open internet.
+Documents you add to the library are saved in `var/library`, or in the folder named by `NAKAL_DATA`. There are no accounts, so set `NAKAL_PUBLIC=1` before you put a copy on the open internet. The library is then read only, and what a visitor checks is not kept.
 
 ## How it fits together
 

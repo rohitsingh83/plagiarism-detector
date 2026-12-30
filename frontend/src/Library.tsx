@@ -39,8 +39,8 @@ export default function Library({ info, changed }: { info?: Info; changed: () =>
     <div className="library">
       <section className="card">
         <div className="row"><h2>Library</h2>
-          <label className="file">{busy ? "Adding" : "Add documents"}<input type="file" multiple disabled={busy} accept=".txt,.md,.docx,.pdf" onChange={(e) => { add(e.target.files); e.target.value = ""; }} /></label></div>
-        {info && <p className="soft">{count(info.documents, "document")}, {count(info.words, "word")}, {count(info.fingerprints, "fingerprint")}. Essays are only checked against what is here.</p>}
+          {info && !info.public && <label className="file">{busy ? "Adding" : "Add documents"}<input type="file" multiple disabled={busy} accept=".txt,.md,.docx,.pdf" onChange={(e) => { add(e.target.files); e.target.value = ""; }} /></label>}</div>
+        {info && <p className="soft">{count(info.documents, "document")}, {count(info.words, "word")}, {count(info.fingerprints, "fingerprint")}. Essays are only checked against what is here.{info.public && " Nobody can change the library of this public copy, so your essays stay private."}</p>}
         {problem && <p className="problem" role="alert">{problem}</p>}
         <label className="field">Filter by title<input type="search" value={filter} onChange={(e) => setFilter(e.target.value)} /></label>
         <ul className="docs">
